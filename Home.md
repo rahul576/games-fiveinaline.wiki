@@ -1,5 +1,8 @@
 Welcome to the games-fiveinaline wiki!
-'''mermaid
-  flowchard TD;
-    setup-dev(Setup);
-'''
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
